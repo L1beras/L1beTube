@@ -107,8 +107,9 @@
 ---
 
 ### 🔧 Установка
-1. Установите расширение **Tampermonkey** (Chrome / Firefox / Edge / Safari)
-2. Нажмите на ссылку: [L1beTube-1.0.0.user.js](https://github.com/L1beras/L1beTube/releases/download/v1.0.0/L1beTube-1.0.0.user.js) или скопируйте код в новый скрипт Tampermonkey
+1. Установите расширение **Violentmonkey** (рекомендуется) — [Chrome Web Store](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) / [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/violentmonkey/) / [GitHub](https://github.com/violentmonkey/violentmonkey)  
+   *Также поддерживается Tampermonkey*
+2. Нажмите на ссылку: [L1beTube-1.0.0.user.js](https://github.com/L1beras/L1beTube/releases/download/v1.0.0/L1beTube-1.0.0.user.js) или скопируйте код в новый скрипт Violentmonkey/Tampermonkey
 3. Подтвердите установку
 4. Откройте YouTube → нажмите `F2` для открытия меню настроек
 
@@ -238,8 +239,9 @@
 ---
 
 ### 🔧 Installation
-1. Install **Tampermonkey** extension (Chrome / Firefox / Edge / Safari)
-2. Click: [L1beTube-1.0.0.user.js](https://github.com/L1beras/L1beTube/releases/download/v1.0.0/L1beTube-1.0.0.user.js) or copy code into new Tampermonkey script
+1. Install **Violentmonkey** (recommended) — [Chrome Web Store](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) / [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/violentmonkey/) / [GitHub](https://github.com/violentmonkey/violentmonkey)  
+   *Tampermonkey is also supported*
+2. Click: [L1beTube-1.0.0.user.js](https://github.com/L1beras/L1beTube/releases/download/v1.0.0/L1beTube-1.0.0.user.js) or copy code into new Violentmonkey/Tampermonkey script
 3. Confirm installation
 4. Open YouTube → press `F2` to open settings menu
 
